@@ -4,9 +4,14 @@ $folders = @('agents', 'references')
 $files = @(
     'SKILL.md'
     'agents\openai.yaml'
+    'references\coverage.md'
+    'references\design-to-code.md'
     'references\first-use.md'
+    'references\interaction-checks.md'
+    'references\platform-guides.md'
     'references\systems.md'
     'references\visual-checks.md'
+    'references\visual-quality.md'
 )
 
 function Test-PlainDirectory([string]$Path) {

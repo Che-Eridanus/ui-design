@@ -33,8 +33,10 @@ src=$(CDPATH= cd -P "$(dirname "$0")" && pwd)/ui-design
 skills=$HOME/.agents/skills
 target=$skills/ui-design
 legacy=$HOME/.codex/skills/ui-design
-set -- SKILL.md agents/openai.yaml references/first-use.md \
-    references/systems.md references/visual-checks.md
+set -- SKILL.md agents/openai.yaml \
+    references/coverage.md references/design-to-code.md references/first-use.md \
+    references/interaction-checks.md references/platform-guides.md \
+    references/systems.md references/visual-checks.md references/visual-quality.md
 
 check_tree "$src" "$@"
 exists "$legacy" && fail "Another installation exists at $legacy"
