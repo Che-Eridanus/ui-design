@@ -34,8 +34,9 @@ skills=$HOME/.agents/skills
 target=$skills/ui-design
 legacy=$HOME/.codex/skills/ui-design
 set -- SKILL.md agents/openai.yaml \
-    references/coverage.md references/design-to-code.md references/first-use.md \
-    references/interaction-checks.md references/platform-guides.md \
+    references/content-integrity.md references/coverage.md references/design-to-code.md \
+    references/first-use.md references/interaction-checks.md references/platform-guides.md \
+    references/review-delivery.md references/session-continuity.md \
     references/systems.md references/visual-checks.md references/visual-quality.md
 
 check_tree "$src" "$@"

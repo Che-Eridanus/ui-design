@@ -39,7 +39,7 @@ src=$(mktemp -d) && git clone --depth 1 https://github.com/Che-Eridanus/ui-desig
 
 ## 安装位置与验证
 
-安装器只复制 Skill 的 10 个文件，包括入口、界面元数据和 8 份按需读取的指南。它不会改动全局或项目的 `AGENTS.md`，也不会在安装时创建 `DESIGN.md`。
+安装器只复制 Skill 的 13 个文件，包括入口、界面元数据和 11 份按需读取的指南。它不会改动全局或项目的 `AGENTS.md`，也不会在安装时创建 `DESIGN.md`。
 
 | 平台 | 安装后的入口 |
 | --- | --- |
@@ -76,6 +76,12 @@ $ui-design 为这个应用新增设备列表页。复用现有主题，支持窄
 $ui-design 解决窗口变窄后工具栏文字被截断的问题，保持交互逻辑不变。用相同窗口尺寸对比修改前后的截图。
 ```
 
+**审查多语言与返回操作**
+
+```text
+$ui-design 只读审查列表、详情和编辑页。用同一条记录对照单语和双语，检查标识格式、刷新反馈、带草稿返回和列表重排。按影响给出证据、建议和复验方法，单列会改变行为的建议。
+```
+
 **先看效果图**
 
 ```text
@@ -88,6 +94,12 @@ $ui-design 先精修总览和表单，把当前界面与效果图并排展示，
 $ui-design 按选定的效果图实现，保持原有功能。对照目标稿检查完整窗口，测试弹层打开时切换主题、编辑后取消和长文本。列出已验证与未验证的状态。
 ```
 
+**分批补验**
+
+```text
+$ui-design 沿用上次审查编号，核实当前运行版本后补验未完成项和重打包后受影响的页面。标明哪些截图能直接对比，哪些只适用于旧版。结束时恢复原来的界面偏好。
+```
+
 ## 按任务查阅
 
 小改动可直接实施。全应用改版优先确认页面与状态，选代表页确定方向，再对照实际渲染。已有规范遇到冲突时先报告差异，获得授权后再合并。
@@ -96,8 +108,9 @@ $ui-design 按选定的效果图实现，保持原有功能。对照目标稿检
 | --- | --- |
 | 项目约定 | [建立与维护规范](ui-design/references/first-use.md) · [选择设计体系](ui-design/references/systems.md) |
 | 视觉精修 | [字体、数字、层次与控件](ui-design/references/visual-quality.md) · [从效果图到实现](ui-design/references/design-to-code.md) |
-| 操作与适配 | [交互和恢复路径](ui-design/references/interaction-checks.md) · [各平台检查重点](ui-design/references/platform-guides.md) |
-| 回归验收 | [页面与状态覆盖](ui-design/references/coverage.md) · [视觉回归和证据等级](ui-design/references/visual-checks.md) |
+| 内容与操作 | [字段格式、多语言与状态来源](ui-design/references/content-integrity.md) · [草稿保护与返回定位](ui-design/references/session-continuity.md) |
+| 适配与实测 | [交互和中断恢复](ui-design/references/interaction-checks.md) · [各平台与共享组件](ui-design/references/platform-guides.md) |
+| 回归验收 | [页面与状态覆盖](ui-design/references/coverage.md) · [视觉回归和证据等级](ui-design/references/visual-checks.md) · [审查、补验与交付](ui-design/references/review-delivery.md) |
 
 验收按页面或流程标注实际依据，从 L1 源码检查、L2 组件渲染、L3 整体模拟、L4 目标平台运行到 L5 真实业务流程。按任务选择，未实测的范围单独列出。预览需要可用的运行环境，连接设备或操作真实业务仍需相应授权。
 
@@ -105,7 +118,7 @@ $ui-design 按选定的效果图实现，保持原有功能。对照目标稿检
 
 内容完全一致时重复安装会提示已安装。目标内容不同、存在额外文件、发现旧位置 `~/.codex/skills/ui-design` 或存在不受支持的链接时，脚本会停止，保留已有内容。
 
-从旧版（含 5 文件版）更新前，请先比较本地修改，把旧的 `ui-design` 目录移到 Codex 扫描范围之外作为备份，再运行安装命令。检查新版入口和 8 份指南后，按需合并自己的修改。移除时将该目录移出扫描范围，并移除自行添加的触发规则。项目的 `DESIGN.md` 可以保留。
+从旧版（含 5 文件版和 10 文件版）更新前，请先比较本地修改，把旧的 `ui-design` 目录移到 Codex 扫描范围之外作为备份，再运行安装命令。检查新版入口和 11 份指南后，按需合并自己的修改。移除时将该目录移出扫描范围，并移除自行添加的触发规则。项目的 `DESIGN.md` 可以保留。
 
 ## 许可证
 

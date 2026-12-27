@@ -25,10 +25,13 @@ description: "新建、精修或按设计稿实现网页、桌面、移动和设
 |---|---|
 | 新产品或缺少设计依据 | 按 [设计体系](references/systems.md) 选主体系，保留项目习惯，避免为此引入组件库 |
 | 全应用、多页面或用户提供特定状态 | 按 [覆盖清单](references/coverage.md) 先定位用户画面，列出页面与关键状态 |
-| 视觉精修、层次不清、观感不协调 | 按 [视觉质量](references/visual-quality.md) 找出具体原因和可见改进 |
+| 视觉精修、层次不清、首屏拥挤 | 按 [视觉质量](references/visual-quality.md) 检查主任务剩余空间和操作辨识度 |
 | 整体改版、参考图、效果图或还原设计稿 | 按 [从效果图到实现](references/design-to-code.md) 确定代表页面和对照条件 |
-| 平台适配或输入方式变化 | 选读 [平台指南](references/platform-guides.md) 的对应部分 |
+| 新增或替换字段、多语言、动态数据或跨页展示 | 按 [内容核对](references/content-integrity.md) 对照取值、显示格式、状态来源和生效时机 |
+| 平台适配、跨端共用控件或输入方式变化 | 选读 [平台指南](references/platform-guides.md) 的对应部分 |
 | 涉及交互、切换或异步状态 | 按 [交互检查](references/interaction-checks.md) 走完变化与恢复过程 |
+| 草稿、多入口离开、列表或表单返回 | 按 [操作连续性](references/session-continuity.md) 核对退出保护、原对象和恢复范围 |
+| 多项审查、截图对比或分批实测 | 按 [审查与交付](references/review-delivery.md) 关联建议、复验结果和待补项 |
 
 ## 落实与验收
 
