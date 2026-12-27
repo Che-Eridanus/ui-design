@@ -1,0 +1,9 @@
+.tmp/
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
