@@ -5,6 +5,7 @@
 - **已有项目**沿用 `DESIGN.md`、主题变量和公共组件，保留现有的设计决策。
 - **首次开发 UI** 时，只有在已获授权且缺少适用规范的情况下，才在项目根目录创建 `DESIGN.md`。
 - **关键数据**先从完整画面看任务和操作，再逐字读一条代表记录。卡片上原有的身份、状态、时间和数量也会核对来源与格式，避免把默认值当成实读结果。
+- **动态文案与可读性**会核对数量变化和不同入口下的最终句子。检查双语布局时，从顶部摘要看到侧栏底部，区分完整文本、实际可见部分和允许省略的内容。
 - **只读审查**可以显式使用此 Skill。它会列出问题、影响和建议，保留项目文件原样。只做设计时可按要求交付效果图或对比稿。
 
 ## 一键安装
@@ -89,6 +90,18 @@ $ui-design 只读审查库存列表。选同一件商品，从首次加载、进
 $ui-design 只读审查列表、详情和编辑页。用同一条记录对照单语和双语，检查标识格式、刷新反馈、带草稿返回和列表重排。切换 0、1 和多条结果，读完整句子。按影响给出证据和复验方法，单列会改变行为的建议。
 ```
 
+**只有一张截图**
+
+```text
+$ui-design 只读检查这张文件管理器截图。逐区读出数量摘要和固定栏状态，指出哪句有语法问题、哪些关键信息看不全。分开说明截图能确认什么、哪些操作还要实际验证。
+```
+
+**修复双语侧栏**
+
+```text
+$ui-design 修复双语侧栏的状态截断，保留原始文件名和现有操作。分别验证文字放大和显示缩放，检查最后一行与相邻按钮。用现有测试核对文案和布局，再看同条件的前后截图。
+```
+
 **先看效果图**
 
 ```text
@@ -120,8 +133,8 @@ $ui-design 沿用上次审查编号，核实当前运行版本后补验未完成
 | 关注点 | 指南 |
 | --- | --- |
 | 项目约定 | [建立与维护规范](ui-design/references/first-use.md) · [选择设计体系](ui-design/references/systems.md) |
-| 视觉精修 | [字体、数字、层次与控件](ui-design/references/visual-quality.md) · [从效果图到实现](ui-design/references/design-to-code.md) |
-| 内容与操作 | [字段格式、数据来源、反例与多语言](ui-design/references/content-integrity.md) · [草稿保护与返回定位](ui-design/references/session-continuity.md) |
+| 视觉精修 | [字体、层次、双语布局与省略](ui-design/references/visual-quality.md) · [从效果图到实现](ui-design/references/design-to-code.md) |
+| 内容与操作 | [字段来源、反例、数量语法与多语言](ui-design/references/content-integrity.md) · [草稿保护与返回定位](ui-design/references/session-continuity.md) |
 | 适配与实测 | [交互和中断恢复](ui-design/references/interaction-checks.md) · [各平台与共享组件](ui-design/references/platform-guides.md) |
 | 回归验收 | [页面与状态覆盖](ui-design/references/coverage.md) · [视觉回归和证据等级](ui-design/references/visual-checks.md) · [审查、补验与交付](ui-design/references/review-delivery.md) |
 
